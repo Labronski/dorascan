@@ -4,7 +4,6 @@ A multi-chain blockchain explorer built for support investigation workflows. Loo
 
 Used actively by a Web3 support team, averaging ~600 lookups per week.
 
----
 
 ## The Problem
 
@@ -12,7 +11,6 @@ Blockchain support investigations require looking up transactions across many di
 
 DoraScan routes any lookup — wallet address or transaction hash — to the right network APIs automatically and returns results in a consistent, readable format.
 
----
 
 ## Features
 
@@ -23,7 +21,6 @@ DoraScan routes any lookup — wallet address or transaction hash — to the rig
 - Surfaces key details: transaction status, timestamps, gas used, token transfers, and wallet activity
 - Fast lookup — reduces manual investigation time significantly
 
----
 
 ## Stack
 
@@ -31,7 +28,6 @@ DoraScan routes any lookup — wallet address or transaction hash — to the rig
 - **HTML / CSS** — frontend interface
 - **Blockchain Explorer APIs** — Etherscan, Polygonscan, Arbiscan, and equivalent APIs for supported chains
 
----
 
 ## Notes
 
